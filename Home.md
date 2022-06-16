@@ -6,4 +6,4 @@ Program czyta wskazane strony z zadaniami Jiry i odczytuje z nich dane potrzebne
 
 **SPIS TREŚCI**
 
-1. [Wersja 1.0.0](https://github.com/ZalewskiPiotr/robocopy_log_reader/wiki/Funkcjonalno%C5%9B%C4%87-programu)
+1. [Wersja 1.0.0](https://github.com/ZalewskiPiotr/jira_reader/wiki/Wersja-1.0.0)
