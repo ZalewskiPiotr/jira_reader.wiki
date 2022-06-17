@@ -1,0 +1,4 @@
+- [ ] Przeniesienie modułu startowego do katalogu głównego aplikacji
+- [ ] Uruchomienie weryfikacji stron za pomocą certyfikatu
+- [ ] Możliwość podania dowolnej liczby tasków
+- [ ] Wyświetlanie w konsoli raportu dla wszystkich podanych tasków. Raport zawiera informacje o czasach
