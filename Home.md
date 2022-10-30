@@ -7,5 +7,6 @@ Program czyta wskazane strony z zadaniami Jiry i odczytuje z nich dane potrzebne
 **SPIS TREŚCI**
 
 1. [Aktualna funkcjonalność programu](https://github.com/ZalewskiPiotr/jira_reader/wiki/0.-Funkcjonalno%C5%9B%C4%87-programu)
-2. [Zmiany w wersji 1.0.0](https://github.com/ZalewskiPiotr/jira_reader/wiki/1.-Wersja-1.0.0)
-3. [Zmiany w wersji 1.1.0](https://github.com/ZalewskiPiotr/jira_reader/wiki/2.-Wersja-1.1.0)
+2. [Zmiany w wersji 1.1.0](https://github.com/ZalewskiPiotr/jira_reader/wiki/2.-Wersja-1.1.0)
+3. [Zmiany w wersji 1.0.0](https://github.com/ZalewskiPiotr/jira_reader/wiki/1.-Wersja-1.0.0)
+
